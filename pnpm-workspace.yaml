@@ -1,0 +1,2 @@
+patchedDependencies:
+  '@stylexjs/unplugin': patches/@stylexjs__unplugin.patch
